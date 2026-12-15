@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use or verify these standalone Lean 4 proofs, please cite this release as below."
+type: software
+title: "Open Lean 4 Symmetry Proofs v1.0: Standalone Bare-Init Formalizations of 2T, Affine E6, E8, Cl(3,0), Dirac/Octonion Algebra, and Anomaly Quantization"
+version: "1.0.0"
+date-released: "2026-12-15"
+license: "MIT"
+authors:
+  - family-names: "Berg"
+    given-names: "Harry R."
+    affiliation: "Independent Researcher, Norway"
+keywords:
+  - Lean 4
+  - formal verification
+  - binary tetrahedral group
+  - McKay correspondence
+  - E8 lattice
+  - Clifford algebra
+  - Tsirelson identity
+  - Cayley-Dickson octonions
+  - Gosset curvature theorem
+  - gauge anomaly cancellation
